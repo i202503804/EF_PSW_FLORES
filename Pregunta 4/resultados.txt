@@ -1,0 +1,6 @@
+Resultados de la prueba de rendimiento con JMeter
+Servicio: GET https://quickpizza.grafana.com/api/quotes
+
+Peticiones ejecutadas: 50
+Tiempo promedio: 474 ms
+Porcentaje de error: 0.00%
